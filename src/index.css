@@ -1,0 +1,43 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    color: #ffffef;
+}
+h1,h2,h3,h4 {
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+}
+.home-img {
+    background-image: url('/public/banner.png');
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.home-img {
+  position: relative;
+}
+.contact-img {
+  background-image: url('https://images.squarespace-cdn.com/content/v1/5926cb5386e6c0ac1a1d5dab/1588349225647-HO348P1OF7C84FRK3VHN/Hero15.jpg?format=2500w');
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+}
+.contact-img {
+  position: relative;
+}
+/* Prevent overflow on mobile */
+@media (max-width: 768px) {
+  .home-img {
+    padding-bottom: 80px;
+  }
+  .contact-img {
+    background-position: 5% center;
+    padding-bottom: 380px;
+  }
+}

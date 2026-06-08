@@ -1,0 +1,11 @@
+/* pangeNotFound */
+.banner{
+    background-image: url('/public/pagenotfound.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.g-button:hover{
+    background-color: #d4af37;
+    border-radius: 4px;
+}
