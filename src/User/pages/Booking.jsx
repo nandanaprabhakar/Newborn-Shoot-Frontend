@@ -21,13 +21,14 @@ function Booking() {
     return (
         <div>
             <Header/>
-            <section className='p-5 d-flex justify-content-between' style={{ backgroundColor: '#0b0c0f' }}>
+            <section className='py-5 px-3 px-md-5' style={{ backgroundColor: '#0b0c0f' }}>
                 <Container sx={{ backgroundColor: 'transparent' }}>
                     <Box sx={{ width: '100%' }}>
                         <Stack spacing={2}>
-                            <Item><Row>
+                            <Item>
+                                <Row>
                                 <Col xs={12} md={8} className='pt-3'>
-                                    <div className='mx-5 my-5' style={{ textAlign: 'start' }}>
+                                    <div className='my-5' style={{ textAlign: 'start', marginInline: "auto", paddingInline: "1rem" }}>
                                         <p className='mb-3 px-1' style={{ color: '#d4af37', fontSize: '10px', border: '2px solid #d4af37', borderRadius: '20px', width: '115px' }}>RESERVE YOUR SPOT</p>
                                         <h2 className='mb-3'>Let's Create Beautiful<br />Memories Together</h2>
                                         <p className='mb-5' style={{ fontStyle: 'italic' }}>Take a moment to fill in the details,to create it truly special.</p>
@@ -43,14 +44,13 @@ function Booking() {
                                     </div>
                                 </Col>
                                 <Col xs={12} md={4} className='d-none d-md-block'>
-                                <img style={{height:'500px', width:'100%'}} src="https://img.freepik.com/free-photo/close-up-new-born-baby-crib_23-2151004184.jpg" alt="" />
+                                <img className="img-fluid h-100" style={{ objectFit: "cover" }} src="https://img.freepik.com/free-photo/close-up-new-born-baby-crib_23-2151004184.jpg" alt="" />
                                 </Col>
                             </Row></Item>
                         </Stack>
                     </Box>
                 </Container>
             </section>
-            {/* <section style={{ backgroundColor: '#1a1c20' }}>jhgfdsdfghjkl</section> */}
             <Footer/>
         </div>
     )

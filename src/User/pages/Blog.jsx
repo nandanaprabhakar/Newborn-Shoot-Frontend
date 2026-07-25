@@ -20,15 +20,15 @@ function Blog() {
             <p>The secrets behind composites in a newborn photoshoot.</p>
           </div>
         </Col>
-        <Col xs={6} md={4} className=''>
-         <img src="https://firstchildphotography.com/wp-content/uploads/2025/11/IMG_4744-1024x731.jpg" height={'306px'} alt="" />
+        <Col xs={12} md={4} >
+         <img className="img-fluid" src="https://firstchildphotography.com/wp-content/uploads/2025/11/IMG_4744-1024x731.jpg"  style={{ width: "100%", height: "300px", objectFit: "cover" }} alt="" />
         </Col>
       </Row>
       </Link>
       <Link to={'/fblg'} style={{textDecoration:'none', color:'#ffffef'}}>
       <Row  className='px-3 py-1 mb-4' style={{border: '1px solid #d4af37', borderRadius:'6px'}}>
-        <Col xs={6} md={4} className=''>
-         <img src="https://whitneyobrien.com/wp-content/uploads/2024/07/16-7621-post/WhichTypeOfNewbornPhotoSessionIsBest05-1024x683.jpg" height={'306px'} alt="" />
+        <Col xs={12} md={4}>
+         <img className="img-fluid" src="https://whitneyobrien.com/wp-content/uploads/2024/07/16-7621-post/WhichTypeOfNewbornPhotoSessionIsBest05-1024x683.jpg"  style={{ width: "100%", height: "300px", objectFit: "cover" }} alt="" />
         </Col>
         <Col xs={12} md={8} className="d-flex align-items-center justify-content-center">
           <div>
@@ -48,8 +48,8 @@ function Blog() {
             <p>Celebrating the beauty and joy of motherhood.</p>
           </div>
         </Col>
-        <Col xs={6} md={4} className=''>
-         <img src="https://laragreenwoodphotography.com/wp-content/uploads/2026/01/mom-cradling-baby-bump-in-tall-grass-field-1024x751.jpg" height={'306px'} alt="" />
+        <Col xs={12} md={4}>
+         <img className="img-fluid" src="https://laragreenwoodphotography.com/wp-content/uploads/2026/01/mom-cradling-baby-bump-in-tall-grass-field-1024x751.jpg"  style={{ width: "100%", height: "300px", objectFit: "cover" }} alt="" />
         </Col>
       </Row>
       </Link>
