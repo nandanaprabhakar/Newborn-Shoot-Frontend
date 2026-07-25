@@ -87,9 +87,26 @@ function Header() {
               >
                 {pages.map((page) => (
                   <MenuItem key={page} onClick={handleCloseNavMenu}>
-                    <Typography sx={{ textAlign: 'center' }} component={Link} to={page == 'Home' ? '/' : page == 'Gallery' ? '/g' : page == 'Book Now' ? '/b' : page == 'Blog' ? '/bl' : page == 'Contact' ? '/c' : '*/'}>{page}</Typography>
+                    <Typography sx={{
+                      textAlign: 'center', textDecoration: "none",
+                      color: "inherit",
+                    }} component={Link} to={page == 'Home' ? '/' : page == 'Gallery' ? '/g' : page == 'Book Now' ? '/b' : page == 'Blog' ? '/bl' : page == 'Contact' ? '/c' : '*/'}>{page}</Typography>
                   </MenuItem>
                 ))}
+                <MenuItem onClick={handleCloseNavMenu}>
+                  <Typography
+                    component={Link}
+                    to="/l"
+                    sx={{
+                      textAlign: "center",
+                      width: "100%",
+                      textDecoration: "none",
+                      color: "inherit",
+                    }}
+                  >
+                    Sign In
+                  </Typography>
+                </MenuItem>
               </Menu>
             </Box>
             <Box component='img' src='https://png.pngtree.com/png-vector/20221121/ourmid/pngtree-golden-photography-camera-logo-png-image_6474113.png' alt="logo" sx={{ height: '40px', display: { xs: 'flex', md: 'none' } }} />
@@ -110,7 +127,7 @@ function Header() {
               Studio Realms
             </Typography>
             <Box sx={{ flexGrow: 1, display: { xs: 'none', md: 'flex' }, justifyContent: 'center' }}>
-              {pages.map((page) =>  (
+              {pages.map((page) => (
                 <Button
                   key={page}
                   component={Link}
@@ -122,7 +139,7 @@ function Header() {
                 </Button>
               ))}
             </Box>
-            <Box sx={{ flexGrow: 0 }}>
+            <Box sx={{ display: { xs: 'none', md: 'block' } }}>
               <Link to={'/l'}><Button variant='contained' sx={{ backgroundColor: '#d4af37', mr: 4 }}>Sign In</Button></Link>
             </Box>
           </Toolbar>

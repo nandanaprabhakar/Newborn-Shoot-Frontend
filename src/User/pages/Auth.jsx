@@ -26,8 +26,8 @@ function Auth({register}) {
                     <Box sx={{ width: '100%' }}>
                         <Stack spacing={2}>
                             <Item><Row>
-                                <Col sm={8} className='pt-3'>
-                                    <div className='mx-5 my-5' style={{ textAlign: 'start' }}>
+                                <Col xs={12} md={8} className="pt-3">
+                                    <div className='px-3 px-md-5 py-5' style={{ textAlign: 'start' }}>
                                         {register?<>
                                         <p className='mb-3 px-1' style={{ color: '#d4af37', fontSize: '10px', border: '2px solid #d4af37', borderRadius: '20px', width: '59px' }}>SIGN UP</p>
                                         <h2 className='mb-3'>Create Your<br />Own Account</h2>
@@ -37,21 +37,22 @@ function Auth({register}) {
                                         <h2 className='mb-3'>Welcome Back<br />To Studio Realms</h2>
                                         <p className='mb-5' style={{ fontStyle: 'italic' }}>Sign in to manage your bookings and treasured memories.</p>
                                         </>}
-                                        {register && <div className='d-flex gap-5 mb-3'>
-                                            <TextField required id="outlined-required" label="Your Name" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
+                                        {register && <div className='mb-3'>
+                                            <TextField fullWidth required id="outlined-required" label="Your Name" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
                                         </div>}
-                                        <div className='d-flex gap-5 mb-3'>
-                                            <TextField required id="outlined-required" label="Your Email" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
+                                        <div className='mb-3'>
+                                            <TextField fullWidth required id="outlined-required" label="Your Email" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
                                         </div>
-                                        <div className='d-flex gap-5 mb-3'>
-                                            <TextField required id="outlined-required" label="Your Password" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
+                                        <div className='mb-3'>
+                                            <TextField fullWidth required id="outlined-required" label="Your Password" sx={{ width: '83%', '& .MuiInputBase-input': { color: '#fff', }, '& .MuiInputLabel-root': { color: '#a7a7b3', }, '& .MuiInputLabel-root.Mui-focused': { color: '#fff', }, '& .MuiOutlinedInput-root': { '& fieldset': { borderColor: '#25272b', }, '&:hover fieldset': { borderColor: '#25272b', }, '&.Mui-focused fieldset': { borderColor: '#25272b', }, }, }} />
                                         </div>
-                                        <Button variant='contained' sx={{ backgroundColor: '#d4af37', width: { xs: '100%', sm: '100%', md: '544px' } }}>Sign In Your Account</Button>
+                                        <Button variant='contained' sx={{ backgroundColor: '#d4af37',  width: '83%',
+    maxWidth: "544px", }}>Sign In Your Account</Button>
                                         {register?<p className='mt-2' style={{ fontSize: '12px' }}>Already have an account? <Link to={'/l'} style={{color: '#d4af37'}}>sign in</Link></p>:<p className='mt-2' style={{ fontSize: '12px' }}>Don't have an account? <Link to={'/r'} style={{color: '#d4af37'}}>sign Up</Link></p>}
 
                                     </div>
                                 </Col>
-                                <Col sm={4}>
+                                <Col xs={12} md={4} className='d-none d-md-block'>
                                     <img style={{ height: '500px', width: '100%' }} src="https://images.squarespace-cdn.com/content/v1/6583191ff54f8b5dcd605a8b/8df5b32e-78fa-4baf-b4fa-05ac82bb5b82/mother-father-kiss-and-baby-black-backdrop.jpg" alt="" />
                                 </Col>
                             </Row></Item>
